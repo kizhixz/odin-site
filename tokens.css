@@ -1,0 +1,21 @@
+/* Estilo do site: cores, letras e medidas. Trocar o visual começa por aqui.
+   Duas fontes, cada uma com um papel: a padrão conta; a cursiva é sempre alguém falando. */
+:root {
+  --fundo: #000000;
+  --tinta: #ffffff;
+  --apoio: #c4c4c4;
+  --discreto: #9c9c9c;
+  --linha: #303030;
+  --linha-forte: #8a8a8a;
+  --sombra: #0d0d0d;
+  --padrao: "Archivo", "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+  --cursiva: "Pinyon Script", "Snell Roundhand", "Segoe Script", cursive;
+  --borda: clamp(4px, .5vw, 7px); /* a moldura branca em volta da tela */
+  --largura: 1240px;
+  --margem: max(20px, 5vw);
+  --lados: max(var(--margem), calc((100vw - var(--largura)) / 2));
+}
+/* faixa invertida: a mesma página, em branco */
+.claro {
+  --fundo: #ffffff; --tinta: #000000; --apoio: #3d3d3d; --discreto: #636363; --linha: #d4d4d4; --linha-forte: #757575;
+}
